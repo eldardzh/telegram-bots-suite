@@ -6,3 +6,4 @@ This log tracks architectural and documentation refinements.
 - `2024-04-04` — capabilities — clarify wording
 - `2024-04-05` — refine engineering invariants
 - `2024-04-05` — capabilities — clarify wording
+- `2024-04-05` — heading hierarchy
