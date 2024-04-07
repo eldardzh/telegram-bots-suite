@@ -8,3 +8,4 @@ This log tracks architectural and documentation refinements.
 - `2024-04-05` — capabilities — clarify wording
 - `2024-04-05` — heading hierarchy
 - `2024-04-06` — refine engineering invariants
+- `2024-04-07` — production status update
