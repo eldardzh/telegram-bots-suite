@@ -13,3 +13,4 @@ This log tracks architectural and documentation refinements.
 - `2024-04-10` — badges + status
 - `2024-04-10` — markdown lint
 - `2024-05-31` — tighten architecture overview
+- `2024-05-31` — rephrase capabilities
