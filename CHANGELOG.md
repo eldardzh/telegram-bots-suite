@@ -16,3 +16,4 @@ This log tracks architectural and documentation refinements.
 - `2024-05-31` — rephrase capabilities
 - `2024-07-16` — improve mermaid diagram
 - `2024-07-17` — improve mermaid diagram
+- `2024-07-18` — link external references
