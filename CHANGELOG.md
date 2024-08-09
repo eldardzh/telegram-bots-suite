@@ -21,3 +21,4 @@ This log tracks architectural and documentation refinements.
 - `2024-07-18` — badge refresh
 - `2024-08-08` — tighten decisions section
 - `2024-08-09` — markdown lint
+- `2024-08-09` — tighten architecture overview
