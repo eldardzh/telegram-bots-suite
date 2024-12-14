@@ -24,3 +24,4 @@ This log tracks architectural and documentation refinements.
 - `2024-08-09` — tighten architecture overview
 - `2024-08-10` — rephrase TL;DR
 - `2024-12-13` — production status update
+- `2024-12-14` — badge refresh
