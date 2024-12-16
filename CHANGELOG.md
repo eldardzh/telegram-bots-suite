@@ -25,3 +25,4 @@ This log tracks architectural and documentation refinements.
 - `2024-08-10` — rephrase TL;DR
 - `2024-12-13` — production status update
 - `2024-12-14` — badge refresh
+- `2024-12-16` — gitignore
