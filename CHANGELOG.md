@@ -27,3 +27,4 @@ This log tracks architectural and documentation refinements.
 - `2024-12-14` — badge refresh
 - `2024-12-16` — gitignore
 - `2024-12-16` — improve mermaid diagram
+- `2024-12-30` — improve mermaid diagram
