@@ -31,3 +31,4 @@ This log tracks architectural and documentation refinements.
 - `2024-12-31` — clarify component responsibilities
 - `2025-01-02` — more precise stack list
 - `2025-01-04` — contact block tidy
+- `2025-03-21` — expand 'My Role' section
