@@ -33,3 +33,4 @@ This log tracks architectural and documentation refinements.
 - `2025-01-04` — contact block tidy
 - `2025-03-21` — expand 'My Role' section
 - `2025-04-08` — badges + status
+- `2025-04-10` — tighten architecture overview
