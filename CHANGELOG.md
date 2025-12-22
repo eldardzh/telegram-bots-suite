@@ -36,3 +36,4 @@ This log tracks architectural and documentation refinements.
 - `2025-04-10` — tighten architecture overview
 - `2025-04-10` — rephrase TL;DR
 - `2025-04-10` — cross-link related repositories
+- `2025-12-22` — refine engineering invariants
