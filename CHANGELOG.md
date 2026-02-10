@@ -41,3 +41,4 @@ This log tracks architectural and documentation refinements.
 - `2026-02-07` — cross-link related repositories
 - `2026-02-09` — badges + status
 - `2026-02-10` — tighten architecture overview
+- `2026-02-10` — rephrase capabilities
